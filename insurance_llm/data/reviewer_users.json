@@ -1,0 +1,14 @@
+{
+  "reviewers": [
+    {
+      "reviewer_id": "reviewer1",
+      "password_hash": "$2b$12$dCUABNKhpjlqiayOPG3F.uUwORt7s4o.wgqI0C31KPTzKbBX/xWuS",
+      "role": "reviewer"
+    },
+    {
+      "reviewer_id": "aditi",
+      "password_hash": "$2b$12$vTr4fiqG0bAFNFi3Xf1ZAuoH9Iz.OP0v/G.wiRWOEvfHLXJ4rJav.",
+      "role": "reviewer"
+    }
+  ]
+}

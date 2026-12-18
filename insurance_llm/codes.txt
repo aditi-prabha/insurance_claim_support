@@ -1,0 +1,9 @@
+##reviewew
+python
+import bcrypt
+password = "Aditi@123"
+hashed = bcrypt.hashpw(
+    password.encode(),
+    bcrypt.gensalt()
+).decode()
+print(hashed)
